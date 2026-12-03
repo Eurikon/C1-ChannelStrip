@@ -24,7 +24,7 @@ The project is licensed under GPL-3.0-or-later and builds upon excellent GPL-3.0
 
 **License**: Pure GPL-3.0-or-later with no open-source dependencies beyond VCV Rack framework
 
-### CHAN-IN (CHAN-IN) - Input Module 
+### CHAN-IN (CHAN-IN) - Input Module
 (8HP)
 
 **Implementation**: ~30% open-source references, ~70% original
@@ -41,7 +41,7 @@ The project is licensed under GPL-3.0-or-later and builds upon excellent GPL-3.0
 
 **License**: GPL-3.0-or-later (fully compatible with all dependencies)
 
-### SHAPE (SHAPE) - Noise Gate 
+### SHAPE (SHAPE) - Noise Gate
 (8HP)
 
 **Implementation**: ~90% original, ~10% theory and framework
@@ -82,7 +82,7 @@ The project is licensed under GPL-3.0-or-later and builds upon excellent GPL-3.0
 
 **License**: GPL-3.0-or-later (fully compatible with entire chain)
 
-### C1COMP (COMP) - Multi-Engine Compressor 
+### C1COMP (COMP) - Multi-Engine Compressor
 (8HP)
 
 **Implementation**: ~30% LSP foundation, ~70% academic theory and hardware-inspired
@@ -518,11 +518,11 @@ This project strictly adheres to ethical software development practices:</br>
 
 For comprehensive module-specific attribution with exact code percentages, algorithm provenance, and licensing chains, see:</br>
 
-- [CHAN-IN dsp references](/docs/manuals/chanin-dsp-references.md)
-- [SHAPE dsp references](/docs/manuals/shape-dsp-references.md)
-- [C1-EQ dsp references](/docs/manuals/c1eq-dsp-references.md)
-- [C1-COMP dsp references](/docs/manuals/c1comp-dsp-references.md)
-- [CHAN-OUT dsp references](/docs/manuals/chanout-dsp-references.md)
+- [CHAN-IN dsp references](https://github.com/Eurikon/C1-ChannelStrip/blob/master/docs/manuals/chanin-dsp-references.md)
+- [SHAPE dsp references](https://github.com/Eurikon/C1-ChannelStrip/blob/master/docs/manuals/shape-dsp-references.md)
+- [C1-EQ dsp references](https://github.com/Eurikon/C1-ChannelStrip/blob/master/docs/manuals/c1eq-dsp-references.md)
+- [C1-COMP dsp references](https://github.com/Eurikon/C1-ChannelStrip/blob/master/docs/manuals/c1comp-dsp-references.md)
+- [CHAN-OUT dsp references](https://github.com/Eurikon/C1-ChannelStrip/blob/master/docs/manuals/chanoutdsp-references.md)
 
 ---
 

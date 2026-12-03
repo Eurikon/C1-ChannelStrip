@@ -1,24 +1,24 @@
 # C1-ChannelStrip
 
-Free classic channel strip plugin for VCV Rack.</br></br>
-![C1-ChannelStrip](/docs/img/C1-ChannelStrip.jpeg)
+Free classic channel strip plugin for VCV Rack.<br><br>
+![C1-ChannelStrip](docs/img/C1-ChannelStrip.jpeg)
 
 ---
 
 ## Overview
 
-**Twisted Cable - C1-ChannelStrip** </br>
-is a classic channel strip for VCV Rack, providing signal processing across 5 modules. </br>
+**Twisted Cable - C1-ChannelStrip** <br>
+is a classic channel strip for VCV Rack, providing signal processing across 5 modules. <br>
 
-The plugin follows standard mixing console signal flow: </br>
-input leveling, noise gate, equalization, compression, and channel output monitoring. </br></br>
+The plugin follows standard mixing console signal flow: <br>
+input leveling, noise gate, equalization, compression, and channel output monitoring. <br><br>
 
-The limited amount of UI controls are based on the hardware controller Softube Console 1 MK2, as it is designed to work in tandem with it.</br> 
-Therefor certain common/expected controls that are not present on the hardware, can be found inside the right-click context menu.</br> 
-When combined with the "C1-Control" plugin (separate purchase), optional hardware integration with Softube Console 1 MK2 becomes fully enabled.</br>
+The limited amount of UI controls are based on the hardware controller Softube Console 1 MK2, as it is designed to work in tandem with it.<br>
+Therefor certain common/expected controls that are not present on the hardware, can be found inside the right-click context menu.<br>
+When combined with the "C1-Control" plugin (separate purchase), optional hardware integration with Softube Console 1 MK2 becomes fully enabled.<br>
 
-The plugin spans 47 HP (not including C1 and the CV expanders) and processes stereo audio through a signal chain. </br>
-Each module provides DSP processing with visual feedback through meters, spectrum analyzers, and LED indicators.</br>
+The five audio modules span 47 HP. Four 3 HP CV expanders bring the complete free set to 59 HP.
+Each module provides DSP processing with visual feedback through meters, spectrum analyzers, and LED indicators.<br>
 
 ## Signal Flow
 
@@ -37,12 +37,12 @@ Each module provides DSP processing with visual feedback through meters, spectru
 
 ## Module Overview
 
-### CHAN-IN - 8HP 
-Input module providing: gain staging, filtering, phase control, and metering</br></br>
-<img src="/docs/img/CHAN-IN.jpeg" style="float:right; margin:0 0 1em 1em;" width="10%" alt="CHAN-IN"> </br></br>
-[USER MANUAL](/docs/manuals/CHAN-IN_manual.md)</br>
+### CHAN-IN - 8HP
+Input module providing: gain staging, filtering, phase control, and metering<br><br>
+<img src="docs/img/CHAN-IN.jpeg" height="200" alt="CHAN-IN"> <br><br>
+[USER MANUAL](docs/manuals/CHAN-IN_manual.md) · [CHI-X MANUAL](docs/manuals/CHI-X_manual.md)<br>
 
-**Signal Processing:** </br>
+**Signal Processing:** <br>
 - VCA with anti-pop slew limiting (25Hz)
 - Level control: -60dB to +6dB
 - High-pass filter: 20Hz to 500Hz (12dB/oct)
@@ -50,82 +50,83 @@ Input module providing: gain staging, filtering, phase control, and metering</br
 - Phase invert control
 - True stereo processing with mono fallback
 
-**Metering:** </br>
+**Metering:** <br>
 - 3 switchable modes: RMS, VU (300ms), PPM
 - 17-LED vertical bar graph per channel
 
 ### SHAPE - 8HP
-Noise gate with envelope following, sidechain input, and waveform visualization.</br></br>
-<img src="/docs/img/SHAPE.jpeg" style="float:right; margin:0 0 1em 1em;" width="10%" alt="SHAPE"> </br></br>
-[USER MANUAL](/docs/manuals/SHAPE_manual.md)</br>
+Noise gate with envelope following, sidechain input, and waveform visualization.<br><br>
+<img src="docs/img/SHAPE.jpeg" height="200" alt="SHAPE"> <br><br>
+[USER MANUAL](docs/manuals/SHAPE_manual.md) · [SH-X MANUAL](docs/manuals/SH-X_manual.md)<br>
 
-**Gate:** </br>
+**Gate:** <br>
 - Threshold: -60dB to 0dB
-- PUNCH control: 0% to 100% (attack time: 0%=5ms slow, 100%=0.1ms fast/punchy)
+- PUNCH control: 0–100% transient boost with a 15 ms decay
+- Attack: independent context-menu setting, 0.1–25 ms
 - Sustain: 0ms to 300ms (hold time)
 - Release: 0.1s to 4s
 - Hard/Soft gate modes
 - Bypass control
 
-**Sidechain:** </br>
+**Sidechain:** <br>
 - External sidechain input for gating control (both audio/CV)
 
-**Visualization:** </br>
+**Visualization:** <br>
 - Waveform display with envelope tracking
 - Horizontal 11 LED gate status indicator
 
 ### C1-EQ - 15HP
-4-band equalizer with four analog character modes and spectrum analyzer.</br></br>
-<img src="/docs/img/C1-EQ.jpeg" style="float:right; margin:0 0 1em 1em;" width="30%" alt="C1-EQ"> </br></br>
-[USER MANUAL](/docs/manuals/C1-EQ_manual.md)</br>
+4-band equalizer with four analog character modes and spectrum analyzer.<br><br>
+<img src="docs/img/C1-EQ.jpeg" height="200" alt="C1-EQ"> <br><br>
+[USER MANUAL](docs/manuals/C1-EQ_manual.md)<br>
 
-**Equalizer:** </br>
+**Equalizer:** <br>
 - 4 bands: LF (20-400Hz), LMF (200-2kHz), HMF (1k-8kHz), HF (4k-20kHz)
 - Gain: ±20dB per band
 - Q control with proportional Q algorithm
 - Band-specific mode switches: Cut/Bell/Shelf for LF and HF bands
 
-**Analog Character Modes:** </br>
+**Analog Character Modes:** <br>
 - Transparent: Clean digital processing
 - Light: Subtle analog warmth
 - Medium: Moderate analog coloration
 - Full: Maximum analog character
 
-**Spectrum Analyzer:** </br>
+**Spectrum Analyzer:** <br>
 - Real-time FFT display (2048-sample window)
 - 128-band resolution (20Hz to 22kHz)
 - Unified peak hold across all bands
 - Worker thread prevents audio thread blocking
 
-**Processing:** </br>
+**Processing:** <br>
 - SIMD-optimized using float_4 vector operations
 - Oversampling: On/Off toggle (typically 4x when enabled, varies by sample rate)
 - Anti-aliasing filtering
 
 ### C1-COMP - 8HP
-Stereo compressor with four compressor types, and sidechain processing (both audio/CV).</br></br>
-<img src="/docs/img/C1-COMP.jpeg" style="float:right; margin:0 0 1em 1em;" width="10%" alt="C1-COMP"> </br></br> 
-[USER MANUAL](/docs/manuals/C1-COMP_manual.md)</br>
+Stereo compressor with four compressor types, and sidechain processing (both audio/CV).<br><br>
+<img src="docs/img/C1-COMP.jpeg" height="200" alt="C1-COMP"> <br><br>
+[USER MANUAL](docs/manuals/C1-COMP_manual.md) · [COM-X MANUAL](docs/manuals/COM-X_manual.md)<br>
 
-**Compressor Types:** </br>
+**Compressor Types:** <br>
 - VCA (SSL G-Series)
 - FET (1176-style)
 - Optical (LA-2A-style)
 - Vari-Mu (Fairchild-style)
 
-**Controls:** </br>
+**Controls:** <br>
 - Threshold: -20dB to +10dB
 - Ratio: 1:1 to 20:1 (quadratic taper)
 - Attack: 6 discrete positions (0.1ms, 0.3ms, 1ms, 3ms, 10ms, 30ms)
-- Release: 100ms to 1200ms, plus AUTO mode
+- Release: manual logarithmic control; the displayed AUTO region does not activate automatic release in 2.1.6
 - Dry/Wet: 0% to 100% (parallel compression)
 - Bypass control
 
-**Metering:** </br>
+**Metering:** <br>
 - Input/Output/Gain Reduction peak meters
 - Horizontal 11 LED Gain Reduction indicator
 
-**Extra Features:** </br>
+**Extra Features:** <br>
 - Reference level switching: 5V or 10V
 - Auto makeup gain option
 - Auto-knee override (0-12dB)
@@ -133,40 +134,40 @@ Stereo compressor with four compressor types, and sidechain processing (both aud
 
 
 ### CHAN-OUT - 8HP
-Output module with dual operating modes, four saturation engines, enhanced metering.</br></br>
-<img src="/docs/img/CHAN-OUT.jpeg" style="float:right; margin:0 0 1em 1em;" width="10%" alt="CHAN-OUT"> </br></br> 
-[USER MANUAL](/docs/manuals/CHAN-OUT_manual.md)</br>
+Output module with dual operating modes, four saturation engines, enhanced metering.<br><br>
+<img src="docs/img/CHAN-OUT.jpeg" height="200" alt="CHAN-OUT"> <br><br>
+[USER MANUAL](docs/manuals/CHAN-OUT_manual.md) · [CHO-X MANUAL](docs/manuals/CHO-X_manual.md)<br>
 
-**Operating Modes:** </br>
+**Operating Modes:** <br>
 - Master mode: -60dB to 0dB, linear pan
 - Channel mode: -60dB to +6dB, equal power pan
 
-**Character Engines:** </br>
+**Character Engines:** <br>
 - Standard: Clean transparent output
 - 2520: Discrete op-amp coloration
 - 8816: Console summing character
 - DM2+: Saturated "analog warmth"
 
-**Each engine provides selectable oversampling:** </br>
+**Each engine provides selectable oversampling:** <br>
 - OFF, 2x, 4x, or 8x oversampling
 - Anti-aliasing filtering
 - Analog behavioral modeling
 
-**Output Controls:** </br>
+**Output Controls:** <br>
 - Volume control with operating mode range
 - Pan control with mode-appropriate law
 - Dim: -30dB to -1dB attenuation
 - Mute with anti-pop slew limiting
 
-**Metering:** </br>
+**Metering:** <br>
 - 17-segment VU meter (post-pan, post-volume)
 - LUFS loudness meter (EBU R128-compliant)
 
-**Goniometer:** </br>
+**Goniometer:** <br>
 - L/R correlation visualization
 - Displays phase relationships and stereo width
 
-**Processing:** </br>
+**Processing:** <br>
 - Custom polyphase SIMD oversampling (SSE2-optimized) for character engines
 - Oversampling: Selectable OFF, 2×, 4×, or 8× per engine (2520, 8816, DM2+)
 - Standard engine: Transparent processing without oversampling
@@ -177,10 +178,10 @@ Output module with dual operating modes, four saturation engines, enhanced meter
 
 ### Console 1 MK2 Support
 
-C1-Control plugin (separate purchase) provides optional integration with Softube Console 1 MK2 hardware, </br>
-enabling hardware control over VCV Rack parameters with bidirectional feedback.</br>
+C1-Control plugin (separate purchase) provides optional integration with Softube Console 1 MK2 hardware, <br>
+enabling hardware control over VCV Rack parameters with bidirectional feedback.<br>
 
-**Supported Modules:** </br>
+**Supported Modules:** <br>
 - CHAN-IN: 4 parameters
 - SHAPE: 6 parameters
 - C1-EQ: 13 parameters
@@ -188,7 +189,7 @@ enabling hardware control over VCV Rack parameters with bidirectional feedback.<
 - CHAN-OUT: 6 parameters
 - C1-ORDER: 2 parameters
 
-**Features:** </br>
+**Features:** <br>
 - Automatic module detection in chain positions
 - Bidirectional MIDI parameter sync
 - Real-time LED ring feedback
@@ -196,7 +197,7 @@ enabling hardware control over VCV Rack parameters with bidirectional feedback.<
 - VU meter display on hardware
 - Zero-configuration operation
 
-**Connection:** </br>
+**Connection:** <br>
 1. Connect Console 1 MK2 via USB
 2. Add C1 module to VCV Rack patch
 3. Connect supported modules to right of C1
@@ -204,16 +205,16 @@ enabling hardware control over VCV Rack parameters with bidirectional feedback.<
 
 ### C1 Expert Mode
 
-Expert Mode enables chain validation for Console 1 MK2 hardware control.</br>
+Expert Mode enables chain validation for Console 1 MK2 hardware control.<br>
 
-**Chain Validation**:</br>
+**Chain Validation**:<br>
 - Detects unsupported modules in the expander chain (CV expanders, third-party modules)
 - LED position blinks red continuously when unsupported module detected
 - MIDI control halts until chain contains only supported modules
 - Prevents LED overflow: positions 1-5 reserved for audio modules only
 - ORDER LED (position 6) only used for ORDER module error indication
 
-**Supported Modules** (5 audio processing modules):</br>
+**Supported Modules** (5 audio processing modules):<br>
 - CHAN-IN (position 0)
 - SHAPE (position 1)
 - C1-EQ (position 2)
@@ -221,14 +222,15 @@ Expert Mode enables chain validation for Console 1 MK2 hardware control.</br>
 - CHAN-OUT (position 4)
 - C1-ORDER (position 5, triggers red blink in Expert Mode)
 
-**Design Rationale**:</br>
-CV expanders are designed for standalone VCV Rack use without Console 1 MK2 hardware. </br>
-Expert Mode enforces this separation by rejecting CV expanders in the hardware-controlled chain.</br>
+**Design Rationale**:<br>
+CV expanders are designed for standalone VCV Rack use without Console 1 MK2 hardware. <br>
+Expert Mode enforces this separation by rejecting CV expanders in the hardware-controlled chain.<br>
 
-**Console 1 MK2** is a registered trademark of Softube AB.</br>
-This plugin is an independent implementation and is not affiliated with, endorsed by, or sponsored by Softube AB.</br>
+**Console 1 MK2** is a registered trademark of Softube AB.<br>
+This plugin is an independent implementation and is not affiliated with, endorsed by, or sponsored by Softube AB.<br>
 
 
+<!-- repository-only:start -->
 ## Building from Source
 
 ### Requirements
@@ -239,52 +241,54 @@ This plugin is an independent implementation and is not affiliated with, endorse
 
 ### Build Instructions
 
-**1. Clone the repository:** </br>
+**1. Clone the repository:** <br>
 
 ```bash
 git clone https://github.com/Eurikon/C1-ChannelStrip.git
 cd C1-ChannelStrip
 ```
 
-**2. Build the plugin:** </br>
+**2. Build the plugin:** <br>
 
 ```bash
 make
 ```
 
-The build system will automatically:</br>
+The build system will automatically:<br>
 - Compile libebur128 from source (included in plugin build)
 - Build the C1-ChannelStrip plugin
 - Link all components together
 
-**3. Install (for development):** </br>
+**3. Install (for development):** <br>
 
 ```bash
 make install
 ```
 
-This installs the plugin to your VCV Rack user plugins directory. </br>
+This installs the plugin to your VCV Rack user plugins directory. <br>
 
 ### Platform-Specific Notes
 
-**macOS:** </br>
+**macOS:** <br>
 - Requires Xcode Command Line Tools
 - Install via: `xcode-select --install`
 
-**Linux:** </br>
+**Linux:** <br>
 - Install build tools: `sudo apt-get install build-essential`
 - Ensure VCV Rack source or SDK is available
 
-**Windows:** </br>
+**Windows:** <br>
 - Requires Visual Studio 2019 or later with C++ support
 - Use MSYS2 or Visual Studio command prompt
 
 ### Troubleshooting Build Issues
 
-**"Cannot find Rack headers":** </br>
+**"Cannot find Rack headers":** <br>
 - Ensure plugin is in `Rack/plugins/C1-ChannelStrip/` directory
 - Or set `RACK_DIR` environment variable to point to Rack installation
 
+
+<!-- repository-only:end -->
 
 ## Usage
 
@@ -318,29 +322,27 @@ This installs the plugin to your VCV Rack user plugins directory. </br>
 - **Stereo Processing**: True stereo with mono fallback
 - **Thread Safety**: Separate audio and UI threads
 - **Sample Rate**: Supports all VCV Rack sample rates
-- **Total HP Width**: 59 HP (all 7 modules when used with C1-Control)
-- **Total Source Code**: ~16,000 lines of DSP code (including C1-Control source)
 
 
 ## Hardware References Disclaimer
 
-  **C1-ChannelStrip** </br>
+  **C1-ChannelStrip** <br>
   references hardware brands and models (SSL, API, Neve, UREI, Teletronix,
   Fairchild, Dangerous Music) solely to describe behavioral characteristics and parameter ranges
-  derived from published specifications and academic literature. </br>
+  derived from published specifications and academic literature. <br>
 
   All implementations are mathematical approximations based on publicly available documentation/product specifications,
-  **not** circuit-accurate emulations. </br>
+  **not** circuit-accurate emulations. <br>
   No proprietary circuit designs, reverse-engineered code, trade secrets, or firmware have been
-  used. </br>
+  used. <br>
 
   All algorithms are derived from open-source GPL-3.0 code, academic research, and scientifically
-  verifiable mathematical models. </br>
+  verifiable mathematical models. <br>
 
   The plugin's design philosophy provides both transparent processing and intentional sonic
-  coloration options, </br>
+  coloration options, <br>
   allowing users to shape their sound with character-inspired processing or maintain clean
-  accuracy as needed.</br>
+  accuracy as needed.<br>
 
 
 ## License
@@ -353,28 +355,32 @@ This project builds upon GPL-3.0-licensed work from:
 This project also uses:
 - **libebur128**: MIT License (Jan Kokemüller) - EBU R128 loudness metering
 
-See [ATTRIBUTION.md](ATTRIBUTION.md) for complete source code credits.</br>
+See [ATTRIBUTION.md](ATTRIBUTION.md) for complete source code credits.<br>
 
 All contributions must be compatible with GPL-3.0 license terms.
 
 
+<!-- repository-only:start -->
 ## Documentation
 
-Technical documentation for each module is available in `docs/`: </br>
-- [CHAN-IN technical specification](/docs/manuals/CHAN-IN_RC1.md)
-- [SHAPE technical specification](/docs/manuals/SHAPE_RC1.md)
-- [C1-EQ technical specification](/docs/manuals/C1-EQ_RC1.md)
-- [C1-COMP technical specification](/docs/manuals/C1-COMP_RC1.md)
-- [CHAN-OUT technical specification](/docs/manuals/CHAN-OUT_RC1.md)
+Technical documentation for each module is available in `docs/`: <br>
+- [CHAN-IN technical specification](docs/manuals/CHAN-IN_RC1.md)
+- [SHAPE technical specification](docs/manuals/SHAPE_RC1.md)
+- [C1-EQ technical specification](docs/manuals/C1-EQ_RC1.md)
+- [C1-COMP technical specification](docs/manuals/C1-COMP_RC1.md)
+- [CHAN-OUT technical specification](docs/manuals/CHAN-OUT_RC1.md)
+
+<!-- repository-only:end -->
 
 ## Contributing
 
-This project follows GPL-3.0 licensing. All contributions must be compatible with GPL-3.0 terms. </br>
+This project follows GPL-3.0 licensing. All contributions must be compatible with GPL-3.0 terms. <br>
 
 ---
 
-**Date**: 03-11-2025</br>
-**Author**: Latif Karoumi</br>
+**Version**: 2.1.6<br>
+**Updated**: 02-12-2026<br>
+**Author**: Latif Karoumi<br>
 
-**Console 1 MK2** is a registered trademark of Softube AB. </br>
-**Copyright © 2025 Twisted Cable. Licensed under GPL-3.0-or-later.** </br>
+**Console 1 MK2** is a registered trademark of Softube AB. <br>
+**Copyright © 2025 Twisted Cable. Licensed under GPL-3.0-or-later.** <br>

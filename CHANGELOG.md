@@ -2,6 +2,15 @@
 
 ---
 
+## 02-12-2026 — Documentation
+
+- Corrected goniometer trace interpretation, SHAPE Punch behavior and current CHAN-IN panel labels.
+- Added CHI-X, SH-X, COM-X and CHO-X manuals with verified CV scaling and placement.
+- Documented current CHI-X filter routing and C1-COMP AUTO-region behavior.
+- Normalized manual panel sizes and links, aligned documentation with 2.1.6, and removed repetitive wording and unqualified CPU figures.
+
+---
+
 ## Version 2.1.6 - 24-09-2026
 
 ### Fixed
@@ -24,6 +33,7 @@
 
 ---
 
+<!-- repository-only:start -->
 ## Pre-Release Development History
 
 *All entries below document the development process prior to v2.1.0 release*
@@ -2995,3 +3005,5 @@ if (instanceId > 0 && instanceId <= 20) {
 - **Clean State**: Proper JSON serialization for save/load
 
 **Status**: Multiple instance control system fully implemented and operational. Hardware button selection (CC21-40), 7-segment display with Segment14 font, keyboard numeric input with pulsing underscore, and three-step LED synchronization all working correctly. Static variable architecture provides O(1) access without polling. JSON persistence maintains instance IDs across sessions.
+
+<!-- repository-only:end -->
