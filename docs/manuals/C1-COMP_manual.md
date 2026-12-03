@@ -5,8 +5,8 @@ C1-COMP is a hybrid compressor module for the C1-ChannelStrip system.<br>
 **Product**: C1-COMP<br>
 **Type**: 8HP Compressor Module<br>
 **Part of**: C1-ChannelStrip Plugin (GPL-3.0-or-later)<br>
-**Plugin Version**: 2.1.6<br>
-**Updated**: 02-12-2026<br>
+**Plugin Version**: 2.1.7<br>
+**Updated**: 03-12-2026<br>
 
 ---
 
@@ -224,7 +224,7 @@ This is the baseline SSL configuration that the other engines derive from.<br>
 - Attack times: Used directly as selected (0.1-30ms)<br>
 - Knee: Hard knee (0dB)<br>
 - Detection: Peak<br>
-- Release: 100-1200ms; the displayed AUTO region does not activate auto-release in 2.1.6<br>
+- Release: 100-1200ms; the displayed AUTO region does not activate auto-release in 2.1.7<br>
 
 **When to use**:<br>
 Use VCA for transparent glue compression on mix buses, drums, or any material where you want gain reduction without adding color. <br>
@@ -336,7 +336,7 @@ Choose based on the material and the engine's natural speed.<br>
 
 Release sets how quickly gain reduction returns after the signal drops below threshold. The control is logarithmic over its manual range. Shorter settings recover quickly; longer settings smooth the return on sustained material.
 
-The upper 90–100% region is labelled AUTO and animates the LED ring. In version 2.1.6, the processing path clamps the control below the AUTO switching point, so selecting that region does not activate automatic release. Use the manual range; the selected compressor engine may impose its own release characteristic.
+The upper 90–100% region is labelled AUTO and animates the LED ring. In version 2.1.7, the processing path clamps the control below the AUTO switching point, so selecting that region does not activate automatic release. Use the manual range; the selected compressor engine may impose its own release characteristic.
 
 The [COM-X expander](COM-X_manual.md) can modulate the manual release control.
 

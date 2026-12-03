@@ -2,12 +2,12 @@
 
 ---
 
-## 02-12-2026 — Documentation
+## Version 2.1.7 - 03-12-2026
 
-- Corrected goniometer trace interpretation, SHAPE Punch behavior and current CHAN-IN panel labels.
-- Added CHI-X, SH-X, COM-X and CHO-X manuals with verified CV scaling and placement.
-- Documented current CHI-X filter routing and C1-COMP AUTO-region behavior.
-- Normalized manual panel sizes and links, aligned documentation with 2.1.6, and removed repetitive wording and unqualified CPU figures.
+### Manual update
+
+- Updated all nine module manual links to the Twisted Cable website.
+- Corrected the five audio module manuals and added CHI-X, SH-X, COM-X and CHO-X guides.
 
 ---
 

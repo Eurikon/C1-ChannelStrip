@@ -2,7 +2,7 @@
 
 **Twisted Cable — C1 Channel Strip**
 
-Version 2.1.6 · Updated 02-12-2026
+Version 2.1.7 · Updated 03-12-2026
 
 COM-X is a 3 HP CV expander for [C1-COMP](C1-COMP_manual.md). Place it immediately to the right of that module, with no module between them. The connection mark turns amber when the matching parent is detected. It has CV inputs only; audio remains patched through the parent.
 
@@ -21,7 +21,7 @@ Amount knobs are bipolar attenuverters: center is 0%, clockwise applies positive
 
 ## Release and compressor type
 
-Release modulation controls the manual release range. In 2.1.6, the parent's processing clamps the release value below the AUTO switching point, so COM-X cannot enable automatic release. See the [C1-COMP manual](C1-COMP_manual.md#release-lower-right-encoder) for the current AUTO-region behavior.
+Release modulation controls the manual release range. In 2.1.7, the parent's processing clamps the release value below the AUTO switching point, so COM-X cannot enable automatic release. See the [C1-COMP manual](C1-COMP_manual.md#release-lower-right-encoder) for the current AUTO-region behavior.
 
 The selected compressor engine may lock or adapt its own ratio, attack or release characteristics. CV changes the parent's controls; it does not remove engine-specific behavior.
 

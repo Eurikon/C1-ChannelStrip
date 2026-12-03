@@ -118,7 +118,7 @@ Stereo compressor with four compressor types, and sidechain processing (both aud
 - Threshold: -20dB to +10dB
 - Ratio: 1:1 to 20:1 (quadratic taper)
 - Attack: 6 discrete positions (0.1ms, 0.3ms, 1ms, 3ms, 10ms, 30ms)
-- Release: manual logarithmic control; the displayed AUTO region does not activate automatic release in 2.1.6
+- Release: manual logarithmic control; the displayed AUTO region does not activate automatic release in 2.1.7
 - Dry/Wet: 0% to 100% (parallel compression)
 - Bypass control
 
@@ -378,8 +378,8 @@ This project follows GPL-3.0 licensing. All contributions must be compatible wit
 
 ---
 
-**Version**: 2.1.6<br>
-**Updated**: 02-12-2026<br>
+**Version**: 2.1.7<br>
+**Updated**: 03-12-2026<br>
 **Author**: Latif Karoumi<br>
 
 **Console 1 MK2** is a registered trademark of Softube AB. <br>

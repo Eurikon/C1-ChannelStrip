@@ -5,8 +5,8 @@ SHAPE is a noise gate module for the C1-ChannelStrip system.<br>
 **Product**: SHAPE<br>
 **Type**: 8HP Noise Gate Module<br>
 **Part of**: C1-ChannelStrip Plugin (GPL-3.0-or-later)<br>
-**Plugin Version**: 2.1.6<br>
-**Updated**: 02-12-2026<br>
+**Plugin Version**: 2.1.7<br>
+**Updated**: 03-12-2026<br>
 
 ---
 

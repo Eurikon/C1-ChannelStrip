@@ -2,7 +2,7 @@
 
 **Twisted Cable — C1 Channel Strip**
 
-Version 2.1.6 · Updated 02-12-2026
+Version 2.1.7 · Updated 03-12-2026
 
 CHI-X is a 3 HP CV expander for [CHAN-IN](CHAN-IN_manual.md). Place it immediately to the right of that module, with no module between them. The connection mark turns amber when the matching parent is detected. It has CV inputs only; audio remains patched through the parent.
 
@@ -21,7 +21,7 @@ Amount knobs are bipolar attenuverters: center is 0%, clockwise applies positive
 
 ## Filter CV behavior
 
-The HPF/LPF labels on CHI-X do not match the filter functions they control in 2.1.6: HPF controls H-CUT and LPF controls L-CUT. The main module itself uses the current H-CUT/L-CUT labels.
+The HPF/LPF labels on CHI-X do not match the filter functions they control in 2.1.7: HPF controls H-CUT and LPF controls L-CUT. The main module itself uses the current H-CUT/L-CUT labels.
 
 At full positive amount, filter CV follows 1 V/oct. Non-zero modulation selects a frequency around the geometric center of the filter range: approximately 4.47 kHz for H-CUT and 100 Hz for L-CUT. The resulting frequency is clamped to 1–20 kHz or 20–500 Hz respectively. Zero modulation uses the main module's knob setting; this is not an additive offset around that knob.
 

@@ -5,8 +5,8 @@ C1-EQ is a 4-band parametric equalizer for the C1-ChannelStrip system.<br>
 **Product**: C1-EQ<br>
 **Type**: 15HP 4-Band Parametric Equalizer<br>
 **Part of**: C1-ChannelStrip Plugin (GPL-3.0-or-later)<br>
-**Plugin Version**: 2.1.6<br>
-**Updated**: 02-12-2026<br>
+**Plugin Version**: 2.1.7<br>
+**Updated**: 03-12-2026<br>
 
 ---
 

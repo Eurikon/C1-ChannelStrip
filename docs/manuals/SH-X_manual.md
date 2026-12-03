@@ -2,7 +2,7 @@
 
 **Twisted Cable — C1 Channel Strip**
 
-Version 2.1.6 · Updated 02-12-2026
+Version 2.1.7 · Updated 03-12-2026
 
 SH-X is a 3 HP CV expander for [SHAPE](SHAPE_manual.md). Place it immediately to the right of that module, with no module between them. The connection mark turns amber when the matching parent is detected. It has CV inputs only; audio remains patched through the parent.
 
